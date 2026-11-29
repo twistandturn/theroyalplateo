@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Menu and Prices in INR | The Royal Plate, Kolkata (Demo)</title>
+<meta name="description" content="Sample menu with starters, biryani, Mughlai specials, Chinese, mains, desserts and beverages, priced in rupees.">
+<meta name="theme-color" content="#501C29">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Menu and Prices in INR | The Royal Plate, Kolkata (Demo)">
+<meta property="og:description" content="Sample menu with starters, biryani, Mughlai specials, Chinese, mains, desserts and beverages, priced in rupees.">
+<meta property="og:image" content="assets/logo/og-image.png">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.className = "js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/logo/logo-header-dark-bg.svg" width="260" height="62" alt="The Royal Plate, home"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" hidden><span class="bars" aria-hidden="true"></span><span class="sr">Menu</span></button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="menu.html" aria-current="page">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <a class="btn btn-gold" href="reservation.html">Reserve a Table</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap page-head-grid">
+    <div><h1>Our menu</h1><p>Twenty-eight plates across seven courses. All prices are in Indian rupees and are sample values for this demo.</p></div>
+    <div class="arch arch-small"><img src="https://images.unsplash.com/photo-1631452180539-96aca7d48617?auto=format&amp;fit=crop&amp;q=75&amp;w=700&amp;h=875" srcset="https://images.unsplash.com/photo-1631452180539-96aca7d48617?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=500 400w, https://images.unsplash.com/photo-1631452180539-96aca7d48617?auto=format&amp;fit=crop&amp;q=75&amp;w=700&amp;h=875 700w, https://images.unsplash.com/photo-1631452180539-96aca7d48617?auto=format&amp;fit=crop&amp;q=75&amp;w=1100&amp;h=1375 1100w" sizes="(min-width: 800px) 320px, 70vw" width="700" height="875" alt="Table spread with bowls of Indian food" fetchpriority="high" decoding="async"></div>
+  </div>
+</section>
+<div class="filters" hidden data-filters="#menu-list">
+  <div class="wrap">
+    <div class="chips" role="group" aria-label="Menu categories"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="starters" aria-pressed="false">Starters</button><button type="button" data-filter="mains" aria-pressed="false">Main Course</button><button type="button" data-filter="biryani" aria-pressed="false">Biryani</button><button type="button" data-filter="mughlai" aria-pressed="false">Mughlai Specials</button><button type="button" data-filter="chinese" aria-pressed="false">Chinese</button><button type="button" data-filter="desserts" aria-pressed="false">Desserts</button><button type="button" data-filter="beverages" aria-pressed="false">Beverages</button></div>
+    <label class="veg-toggle"><input type="checkbox" id="veg-only"> Vegetarian only</label>
+  </div>
+</div>
+<div class="section menu-section">
+  <div class="wrap" id="menu-list">
+    <p class="key"><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span> Vegetarian <span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span> Non-vegetarian</p>
+    <p class="sr" id="menu-status" role="status"></p>
+    <p class="empty" id="menu-empty" hidden>There are no vegetarian dishes in this category. Turn off "Vegetarian only" or pick another category.</p>
+    <section class="menu-cat" id="starters" data-cat="starters" aria-labelledby="starters-h">
+  <h2 id="starters-h">Starters</h2>
+  <ul class="dishes"><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1788843304145-bec146aa83c5?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1788843304145-bec146aa83c5?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1788843304145-bec146aa83c5?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1788843304145-bec146aa83c5?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Skewers of marinated paneer, mushrooms and peppers" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Tandoori Paneer Tikka</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹345</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Hung-curd marinated paneer with peppers and mushrooms, charred in the tandoor.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Samosas with green chilli and pomegranate seeds" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Punjabi Samosa</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹195</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Flaky pastry filled with spiced potato and peas, with tamarind and mint chutneys.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1775211578178-61f06027adf3?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1775211578178-61f06027adf3?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1775211578178-61f06027adf3?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1775211578178-61f06027adf3?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Tandoori chicken with flatbread and yoghurt dip" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Tandoori Chicken</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹425</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>Chicken in Kashmiri chilli and yoghurt, roasted until smoky at the edges.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1727280376746-b89107a5b0df?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1727280376746-b89107a5b0df?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1727280376746-b89107a5b0df?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1727280376746-b89107a5b0df?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Tray of spiced chicken wings with a dipping sauce" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Charcoal Chicken Wings</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹365</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>Wings tossed in ginger, garlic and roasted cumin, finished over coals.</p>
+  </div>
+</li></ul>
+</section><section class="menu-cat" id="mains" data-cat="mains" aria-labelledby="mains-h">
+  <h2 id="mains-h">Main Course</h2>
+  <ul class="dishes"><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1742599361574-6fb156181466?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1742599361574-6fb156181466?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1742599361574-6fb156181466?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1742599361574-6fb156181466?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Creamy chicken tikka masala" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Chicken Tikka Masala</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹445</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>Charred chicken tikka folded into a tomato, cream and fenugreek gravy.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Paneer curry in a metal bowl beside rice" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Paneer Butter Masala</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹385</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Soft paneer in a velvety tomato and cashew sauce with a touch of butter.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1788601988466-9f361c34c6cb?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1788601988466-9f361c34c6cb?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1788601988466-9f361c34c6cb?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1788601988466-9f361c34c6cb?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Bowl of dal makhani with rice, onion salad and flatbread" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Royal Dal Makhani</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹325</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Black lentils simmered slowly overnight, finished with cream.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Salmon in a creamy sauce with lemon and herbs" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Salmon in Lemon Cream</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹695</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>Our continental plate: seared salmon, lemon cream sauce and fresh herbs.</p>
+  </div>
+</li></ul>
+</section><section class="menu-cat" id="biryani" data-cat="biryani" aria-labelledby="biryani-h">
+  <h2 id="biryani-h">Biryani</h2>
+  <ul class="dishes"><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Plate of chicken biryani" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Royal Chicken Biryani</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹425</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>Saffron basmati and tender chicken, sealed and cooked on dum. Served with raita.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="White bowl of biryani rice and meat" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Mutton Dum Biryani</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹495</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>Slow-cooked mutton layered with long-grain rice, fried onion and kewra.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1633945274309-2c16c9682a8c?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1633945274309-2c16c9682a8c?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1633945274309-2c16c9682a8c?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1633945274309-2c16c9682a8c?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Biryani served on a white plate" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Kolkata Chicken Biryani</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹375</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>The city favourite: fragrant, lightly spiced rice with chicken, potato and egg.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1752673508949-f4aeeaef75f0?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1752673508949-f4aeeaef75f0?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1752673508949-f4aeeaef75f0?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1752673508949-f4aeeaef75f0?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Rice dish served in a clay bowl" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Clay Pot Handi Biryani</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹445</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>Chicken biryani finished and brought to the table in an earthen handi.</p>
+  </div>
+</li></ul>
+</section><section class="menu-cat" id="mughlai" data-cat="mughlai" aria-labelledby="mughlai-h">
+  <h2 id="mughlai-h">Mughlai Specials</h2>
+  <ul class="dishes"><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1742599361539-f096753d1100?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1742599361539-f096753d1100?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1742599361539-f096753d1100?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1742599361539-f096753d1100?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Chicken curry served with rice" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Mughlai Chicken Chaap</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹395</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>Chicken leg braised in a poppy seed, cashew and ghee gravy.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1777891257717-6a83ac8e0bac?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1777891257717-6a83ac8e0bac?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1777891257717-6a83ac8e0bac?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1777891257717-6a83ac8e0bac?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Grilled meat skewers with flatbread and charred vegetables" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Special Mutton Kebab</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹545</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>Hand-minced mutton with whole spices, grilled on skewers, with flatbread.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1690401767645-595de0e0e5f8?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1690401767645-595de0e0e5f8?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1690401767645-595de0e0e5f8?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1690401767645-595de0e0e5f8?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Pale, creamy stew in a white bowl" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Mutton Rezala</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹545</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>A pale, aromatic yoghurt and cashew stew scented with kewra.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1708782344137-21c48d98dfcc?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1708782344137-21c48d98dfcc?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1708782344137-21c48d98dfcc?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1708782344137-21c48d98dfcc?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Bowl of rich meat curry on a wooden table" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Nawabi Mutton Korma</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹525</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>Mutton in a deep brown-onion gravy with mace and green cardamom.</p>
+  </div>
+</li></ul>
+</section><section class="menu-cat" id="chinese" data-cat="chinese" aria-labelledby="chinese-h">
+  <h2 id="chinese-h">Chinese</h2>
+  <ul class="dishes"><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Stir-fried noodles with vegetables" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Vegetable Hakka Noodles</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹295</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Wok-tossed noodles with crisp vegetables and spring onion.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Bowl of fried rice" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Burnt Garlic Fried Rice</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹285</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Jasmine rice stir-fried over high heat with golden garlic.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1783699373851-7dc900256c25?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1783699373851-7dc900256c25?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1783699373851-7dc900256c25?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1783699373851-7dc900256c25?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Steamed dumplings with sauce on a plate" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Steamed Chicken Momos</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹265</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>Hand-folded dumplings with a fiery red chilli dip.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1710508774177-7ac2f3492675?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1710508774177-7ac2f3492675?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1710508774177-7ac2f3492675?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1710508774177-7ac2f3492675?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Sauce-glazed meat on a white plate" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Kolkata Chilli Chicken</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹365</span></div>
+    <p><span class="diet diet-non" role="img" aria-label="Non-vegetarian" title="Non-vegetarian"></span>Crisp chicken glazed with soy, green chilli and onion.</p>
+  </div>
+</li></ul>
+</section><section class="menu-cat" id="desserts" data-cat="desserts" aria-labelledby="desserts-h">
+  <h2 id="desserts-h">Desserts</h2>
+  <ul class="dishes"><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1593701461250-d7b22dfd3a77?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1593701461250-d7b22dfd3a77?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1593701461250-d7b22dfd3a77?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1593701461250-d7b22dfd3a77?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Gulab jamun in a black pan" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Gulab Jamun</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹165</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Warm milk dumplings soaked in cardamom and rose syrup.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1769576918185-f4f57316d78a?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1769576918185-f4f57316d78a?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1769576918185-f4f57316d78a?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1769576918185-f4f57316d78a?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Round Indian sweets topped with pistachios" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Pistachio Sandesh</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹195</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Delicate Bengali chhena sweets topped with pistachio.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1778448806852-db6a837fa98f?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1778448806852-db6a837fa98f?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1778448806852-db6a837fa98f?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1778448806852-db6a837fa98f?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Golden jalebi arranged on a plate" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Saffron Jalebi</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹175</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Crisp, syrup-filled spirals fried to order.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1605194000384-439c3ced8d15?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1605194000384-439c3ced8d15?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1605194000384-439c3ced8d15?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1605194000384-439c3ced8d15?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Strawberries served in a black bowl" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Strawberries and Cream</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹225</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Fresh seasonal strawberries with lightly sweetened vanilla cream.</p>
+  </div>
+</li></ul>
+</section><section class="menu-cat" id="beverages" data-cat="beverages" aria-labelledby="beverages-h">
+  <h2 id="beverages-h">Beverages</h2>
+  <ul class="dishes"><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Glass of mango lassi beside a fresh mango" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Mango Lassi</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹175</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Thick churned yoghurt with ripe mango and a pinch of cardamom.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1761483281417-778013dc0177?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1761483281417-778013dc0177?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1761483281417-778013dc0177?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1761483281417-778013dc0177?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Tea being poured into small clay cups" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Kulhad Masala Chai</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹95</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Ginger and cardamom tea poured into a clay cup.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1634496064950-02f043806b09?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1634496064950-02f043806b09?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1634496064950-02f043806b09?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1634496064950-02f043806b09?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Green mint drink with two straws" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Fresh Mint Cooler</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹155</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Muddled mint, lime and soda over ice.</p>
+  </div>
+</li><li class="dish">
+  <div class="dish-photo"><img src="https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260" srcset="https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&amp;fit=crop&amp;q=75&amp;w=120&amp;h=120 120w, https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&amp;fit=crop&amp;q=75&amp;w=260&amp;h=260 260w, https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=400 400w" sizes="(min-width: 700px) 128px, 92px" width="260" height="260" alt="Red iced drink with a sprig of greenery" loading="lazy" decoding="async"></div>
+  <div class="dish-body">
+    <div class="dish-line"><h3>Hibiscus Berry Cooler</h3><span class="leader" aria-hidden="true"></span><span class="price"><span class="sr">Price: </span>₹185</span></div>
+    <p><span class="diet diet-veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>Tart hibiscus and berry infusion served chilled.</p>
+  </div>
+</li></ul>
+</section>
+    <p class="small">Photographs are representative stock images. Please tell your server about any allergies. Taxes extra as applicable (demo note).</p>
+  </div>
+</div>
+<section class="section burgundy cta">
+  <div class="wrap narrow">
+    <h2>Your table, whenever the occasion calls</h2>
+    <p>Family lunches, anniversaries, or a long dinner with old friends. Choose a date and tell us how many are coming.</p>
+    <a class="btn btn-gold" href="reservation.html">Reserve a Table</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <img src="assets/logo/logo-stacked-gold.svg" width="260" height="200" alt="The Royal Plate: Where Every Bite Tells a Story." loading="lazy">
+    </div>
+    <div><h2>Visit</h2><address>12 Demo Lane, Park Street Area<br>Kolkata 700016, West Bengal<br><span class="demo-tag">Fictional demo address</span></address></div>
+    <div><h2>Hours</h2><dl class="hours">
+  <div><dt>Monday to Thursday</dt><dd>12:00 pm to 10:30 pm</dd></div>
+  <div><dt>Friday to Sunday</dt><dd>12:00 pm to 11:30 pm</dd></div>
+</dl></div>
+    <div><h2>Explore</h2><ul class="foot-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="reservation.html">Reservations</a></li><li><a href="credits.html">Photo credits</a></li></ul></div>
+  </div>
+  <div class="wrap foot-note">
+    <p>The Royal Plate is a fictional restaurant. This is a portfolio demonstration website: names, prices, hours and contact details are sample content.</p>
+  </div>
+</footer>
+<div class="dock">
+  <a href="menu.html">Menu</a>
+  <a href="#" data-whatsapp>WhatsApp</a>
+  <a class="dock-main" href="reservation.html">Reserve</a>
+</div>
+<dialog class="notice" id="notice" aria-labelledby="notice-title">
+  <h2 id="notice-title">Demo contact</h2>
+  <p id="notice-text"></p>
+  <form method="dialog"><button class="btn btn-burgundy">Close</button></form>
+</dialog>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
